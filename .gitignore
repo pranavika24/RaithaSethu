@@ -1,0 +1,25 @@
+# Flutter
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-plugins-dependencies
+build/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+.dart_tool
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache
+
+# Python
+__pycache__/
+*.pyc
+.env
+.env.*
+instance/
+.pytest_cache/
+
+# VS Code
+.vscode/
