@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import '../features/auth/screens/biometric_screen.dart';
 import '../features/auth/screens/forgot_password_screen.dart';
 import '../features/auth/screens/login_screen.dart';
+import '../features/customer/screens/tracking_screen.dart';
 import '../features/auth/screens/otp_screen.dart';
 import '../features/auth/screens/onboarding_screen.dart';
 import '../features/auth/screens/signup_screen.dart';
