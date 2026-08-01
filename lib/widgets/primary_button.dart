@@ -4,7 +4,7 @@ import '../core/colors/app_colors.dart';
 /// Professional reusable primary button.
 class PrimaryButton extends StatelessWidget {
   final String text;
-  final VoidCallback onPressed;
+  final VoidCallback? onPressed;
   final bool enabled;
   final IconData? icon;
 

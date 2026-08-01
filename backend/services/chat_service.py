@@ -1,5 +1,7 @@
+from __future__ import annotations
 
-# Placeholder AI chat service for future conversational backend integration.
+from services.ai_service import generate_ai_chat_response
+
 
 def generate_chat_response(message: str) -> str:
-    return 'This is a placeholder response. Connect to the AI engine in production for intelligent chat.'
+    return generate_ai_chat_response(message)

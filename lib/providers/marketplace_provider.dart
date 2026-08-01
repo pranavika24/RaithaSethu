@@ -9,3 +9,23 @@ final marketplaceProvider = FutureProvider<List<Crop>>((ref) async {
   final repository = ref.watch(marketplaceRepositoryProvider);
   return repository.fetchCrops();
 });
+
+final auctionsProvider = FutureProvider<List<Map<String, dynamic>>>((ref) async {
+  final apiService = ref.watch(apiServiceProvider);
+  return apiService.fetchAuctions();
+});
+
+final ordersProvider = FutureProvider<List<Map<String, dynamic>>>((ref) async {
+  final apiService = ref.watch(apiServiceProvider);
+  return apiService.fetchOrders();
+});
+
+final notificationsProvider = FutureProvider<List<Map<String, dynamic>>>((ref) async {
+  final apiService = ref.watch(apiServiceProvider);
+  return apiService.fetchNotifications();
+});
+
+final blockchainProvider = FutureProvider<List<Map<String, dynamic>>>((ref) async {
+  final apiService = ref.watch(apiServiceProvider);
+  return apiService.fetchBlockchainHistory();
+});

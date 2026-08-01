@@ -1,5 +1,8 @@
+from __future__ import annotations
 
-# Placeholder file upload service for future image storage.
+from pathlib import Path
+
 
 def upload_image(file_data: bytes, filename: str) -> str:
-    return f'https://cdn.raithasethu.dev/{filename}'
+    safe_name = Path(filename).name.replace(' ', '_')
+    return f'https://cdn.raithasethu.dev/uploads/{safe_name}'
